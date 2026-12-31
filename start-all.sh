@@ -11,7 +11,7 @@ export OLLAMA_BASE_URL=http://127.0.0.1:11434
 unset DATABASE_URL
 export USE_OLLAMA_DOCKER=false   # Ollama is started below instead
 
-echo "=== CUSTOM IMAGE v1 ==="
+echo "=== CUSTOM IMAGE v2 ==="
 mountpoint -q "$VOLUME" || echo "WARNING: no volume is mounted at $VOLUME. Data WILL BE LOST when this pod stops."
 
 if ! mkdir -p "$DATA_DIR" "$OLLAMA_MODELS" || ! touch "$DATA_DIR/.write-test"; then
