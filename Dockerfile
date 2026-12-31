@@ -1,4 +1,4 @@
-FROM ollama/ollama:0.40.23 AS ollama
+FROM ollama/ollama:0.40.26 AS ollama
 
 FROM ghcr.io/open-webui/open-webui:v0.14.0
 COPY --from=ollama /usr/bin/ollama /usr/bin/ollama

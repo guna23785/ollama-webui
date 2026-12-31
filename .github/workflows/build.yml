@@ -17,7 +17,7 @@ jobs:
         run: echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
       - name: Build and push
         run: |
-          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}:v1"
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}:v2"
           docker build --platform linux/amd64 -t "$IMAGE" .
           docker push "$IMAGE"
           echo "Use this in RunPod: $IMAGE" >> "$GITHUB_STEP_SUMMARY"
